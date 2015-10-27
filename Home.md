@@ -13,7 +13,7 @@ v1.0.1
 
 v1.0.2
 ----
-- Include receipt validation => use StoreKit API to validate and pass transactions to Tenjin Server
+- Pass transactions to Tenjin server
 - Standardize revenue event capture => Allow users to send revenue events manually (ProductID, Currency Locale, Quantity, Price). They can also send us a SKPaymentTransaction where we send our server the following on our own. Need to figure out a way to check and validate receipts.
 - Change GET requests to POST
 
