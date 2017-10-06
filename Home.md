@@ -134,3 +134,7 @@ v1.7.2
 v1.7.3
 ----
 - Add retry logic for `getUser` if not 200/202 error
+
+v1.7.4
+----
+- Add App Device User Agent params
