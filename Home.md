@@ -138,3 +138,7 @@ v1.7.3
 v1.7.4
 ----
 - Add App Device User Agent params
+
+v1.7.5
+----
+- Add GDPR Support
