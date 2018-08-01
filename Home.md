@@ -146,3 +146,7 @@ v1.7.5
 v1.7.6
 ----
 - Update GDPR Support
+
+v1.7.7
+----
+- Fix GDPR bug
