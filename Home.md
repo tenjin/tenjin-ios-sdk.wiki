@@ -150,3 +150,19 @@ v1.7.6
 v1.7.7
 ----
 - Fix GDPR bug
+
+v1.7.6
+----
+- Update GDPR Support
+
+v1.7.7
+----
+- Fix GDPR bug
+
+v1.7.8
+----
+- Version bump for Cordova
+
+v1.7.9
+----
+- Fix NSInvalidArgumentException bug
